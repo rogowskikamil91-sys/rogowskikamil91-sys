@@ -1,16 +1,19 @@
-## Hi there 👋
+# Kamil Rogowski
 
-<!--
-**rogowskikamil91-sys/rogowskikamil91-sys** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Independent security researcher focused on responsible disclosure and web application security.
 
-Here are some ideas to get you started:
+## Focus areas
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+* Web application security
+* Authentication and access control
+* Business logic testing
+* Client-side security
+* Clear and reproducible vulnerability reporting
+
+## Approach
+
+I approach security testing with a practical understanding of websites, user flows and real-world attack surfaces. My work follows responsible disclosure principles and stays within the authorized scope of each program.
+
+## Contact
+
+* HackerOne: `@rogowiak`
